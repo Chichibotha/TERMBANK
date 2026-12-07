@@ -1,11 +1,29 @@
-# TermBank
+# TermBank – Bank Teller Terminal
 
-1. In VS Code: File > Open Folder... and choose this `TermBank` folder.
-2. Install the free "Live Server" extension (once).
-3. Open `index.html`, then click "Go Live" in the bottom bar (or right-click `index.html` > Open with Live Server).
-4. In the terminal on the page, type `login T01`, then `help`.
+TermBank is a browser-based banking terminal application developed entirely using Vanilla JavaScript. The project simulates the daily operations of a bank teller at a physical bank branch, allowing tellers to manage customer accounts and process banking transactions through a command-line-style interface.
 
-The files in this folder are the finished project (Milestone 12). `NOTES.md` has the design decisions and a demo script.
-The `milestones` folder has earlier versions for reference (m6 to m10 are single-file: open their index.html by double-clicking; m11 is modular and needs Live Server).
+## Features
 
-The look (a phone-style banking app) is set up in `theme.js`. To go back to the plain green terminal, delete the `applyMobileTheme();` line in `main.js`.
+- **Account Management:** Create, search, display, list, and close customer accounts.
+- **Teller Sessions:** Login and logout functionality to manage teller shifts.
+- **Transactions:** Process cash deposits and withdrawals.
+- **Fund Transfers:** Transfer funds between customer accounts with manager approval for large transactions.
+- **Transaction History:** View recent account transactions and reverse mistaken transactions.
+- **Currency Exchange:** Retrieve live exchange rates and perform currency conversions.
+- **Command Interface:** Execute banking operations through a text-based terminal.
+
+## Technologies Used
+
+- HTML5
+- Vanilla JavaScript (ES6+)
+- DOM Manipulation
+- JavaScript Classes and Objects
+- Arrays and Data Structures
+- Async/Await and Promises
+- Fetch API
+
+## Project Objective
+
+The goal of TermBank is to apply core JavaScript programming concepts to build a functional, interactive application that simulates real-world banking operations. It demonstrates problem-solving, object-oriented programming, asynchronous JavaScript, error handling, and modular code organization.
+
+**Note:** TermBank is an educational project and does not process real financial transactions.
