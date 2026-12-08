@@ -4,10 +4,6 @@ function print(text) {
   output.scrollTop = output.scrollHeight;
 }
 
-// -----------------------------------------
-// Your code starts here - Milestone 1 first!
-// -----------------------------------------
-
 /* ---------- Milestones 3-5: Accounts (locked down, with savings; stored in a Map) ---------- */
 
 const SAVINGS_FEE = 10;
@@ -123,7 +119,7 @@ function handleWithdraw(args) {
   print(`Withdrew ${args[1]}${feeNote}. New balance: ${account.balance}`);
 }
 
-/* ---------- Saving data as JSON: browser storage + an optional .json file ---------- */
+/* ---------- Saving data as JSON: browser storage + a .json file ---------- */
 
 const STORAGE_KEY = "termbank-data";
 let warnedAboutSaving = false;
